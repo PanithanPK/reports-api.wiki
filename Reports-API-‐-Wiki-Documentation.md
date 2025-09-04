@@ -1,5 +1,3 @@
-# Reports API - Wiki Documentation
-
 ## Project Overview
 
 **Repository:** https://github.com/PanithanPK/reports-api
